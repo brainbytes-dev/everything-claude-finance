@@ -1,0 +1,42 @@
+{
+  "hooks": [
+    {
+      "type": "PostToolUse",
+      "matcher": "Write|Edit",
+      "hooks": [
+        {
+          "command": "node ${CLAUDE_PLUGIN_ROOT}/scripts/hooks/calculation-check.js",
+          "description": "Check for hardcoded numbers without sources, unflagged assumptions, and missing currencies"
+        },
+        {
+          "command": "node ${CLAUDE_PLUGIN_ROOT}/scripts/hooks/standards-check.js",
+          "description": "Check for mixed IFRS and GAAP terminology in the same document"
+        },
+        {
+          "command": "node ${CLAUDE_PLUGIN_ROOT}/scripts/hooks/compliance-reminder.js",
+          "description": "Check for insider information risks, AML triggers, and conflict of interest terms"
+        }
+      ]
+    },
+    {
+      "type": "SessionStart",
+      "matcher": "*",
+      "hooks": [
+        {
+          "command": "node ${CLAUDE_PLUGIN_ROOT}/scripts/hooks/session-start.js",
+          "description": "Display welcome message with available finance commands"
+        }
+      ]
+    },
+    {
+      "type": "Stop",
+      "matcher": "*",
+      "hooks": [
+        {
+          "command": "echo 'AUDIT TRAIL REMINDER: Ensure all financial analyses produced in this session are saved with documented assumptions, source references, and version information for audit traceability.'",
+          "description": "Remind user to maintain audit trail documentation"
+        }
+      ]
+    }
+  ]
+}

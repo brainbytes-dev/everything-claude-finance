@@ -1,0 +1,56 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "<your-github-pat>"
+      },
+      "description": "GitHub integration for repository access, issue tracking, and pull request management. Required for version-controlled financial models and collaborative analysis workflows."
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "description": "Persistent memory for storing client profiles, engagement context, recurring assumptions, and cross-session financial data references."
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "description": "Structured multi-step reasoning for complex financial analyses such as DCF valuations, LBO models, and multi-scenario planning that require sequential calculation chains."
+    },
+    "firecrawl": {
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp"],
+      "env": {
+        "FIRECRAWL_API_KEY": "<your-firecrawl-api-key>"
+      },
+      "description": "Web scraping for extracting financial data from company websites, regulatory filings, investor relations pages, and public financial databases."
+    },
+    "exa": {
+      "command": "npx",
+      "args": ["-y", "exa-mcp-server"],
+      "env": {
+        "EXA_API_KEY": "<your-exa-api-key>"
+      },
+      "description": "Semantic search for finding relevant financial research, market analysis, regulatory updates, and comparable transaction data across the web."
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "description": "Browser automation for accessing financial data platforms, downloading reports from regulatory databases, and interacting with web-based financial tools."
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "description": "Documentation lookup for financial libraries, accounting frameworks, and regulatory reference materials. Useful for verifying standard requirements and API documentation."
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@notionhq/notion-mcp-server"],
+      "env": {
+        "NOTION_API_KEY": "<your-notion-api-key>"
+      },
+      "description": "Notion integration for managing deal pipelines, engagement trackers, audit workpapers, and collaborative financial planning documents."
+    }
+  }
+}

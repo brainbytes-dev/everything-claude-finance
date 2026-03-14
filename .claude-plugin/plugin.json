@@ -1,0 +1,13 @@
+{
+  "name": "everything-claude-finance",
+  "version": "1.0.0",
+  "description": "The complete finance, accounting, and economics system for Claude Code — 20 specialized agents, 70+ skills, 22 commands covering investment banking, FP&A, accounting, tax, VC/PE, wealth management, and economics",
+  "author": {
+    "name": "Brain Bytes",
+    "url": "https://github.com/brainbytes-dev"
+  },
+  "homepage": "https://github.com/brainbytes-dev/everything-claude-finance",
+  "repository": "https://github.com/brainbytes-dev/everything-claude-finance",
+  "license": "MIT",
+  "keywords": ["claude-code", "finance", "investment-banking", "accounting", "tax", "fpa", "venture-capital", "private-equity", "economics", "valuation", "compliance", "ifrs", "gaap", "controlling", "treasury"]
+}
